@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Cotizador de Consumo Eléctrico</string>
+    <string name="screen_title">Cotizador de Consumo Eléctrico</string>
+    <string name="screen_subtitle">Ingresa los datos del equipo para estimar consumo y costo mensual.</string>
+    <string name="equipment_hint">Equipo</string>
+    <string name="watts_hint">Potencia (W)</string>
+    <string name="hours_hint">Horas por día</string>
+    <string name="days_hint">Días al mes</string>
+    <string name="rate_hint">Tarifa S/ por kWh</string>
+    <string name="discount_hint">Descuento (%) opcional</string>
+    <string name="calculate_button">Calcular consumo</string>
+    <string name="clear_button">Limpiar</string>
+    <string name="result_empty">Resultados:</string>
+    <string name="result_format">Equipo: %1$s\nPotencia: %2$.2f W\nConsumo mensual: %3$.2f kWh\nCosto sin descuento: S/ %4$.2f\nCosto final: S/ %5$.2f</string>
+    <string name="error_required_field">Completa este campo</string>
+    <string name="error_complete_required">Completa todos los campos obligatorios</string>
+    <string name="error_invalid_number">Ingresa un número válido</string>
+    <string name="error_equipment_required">Ingresa el nombre del equipo</string>
+    <string name="error_watts_range">La potencia debe ser mayor que 0</string>
+    <string name="error_hours_range">Las horas deben ser mayores que 0 y máximo 24</string>
+    <string name="error_days_range">Los días deben estar entre 1 y 31</string>
+    <string name="error_rate_range">La tarifa debe ser mayor que 0</string>
+    <string name="error_discount_range">El descuento debe estar entre 0 y 100</string>
+</resources>

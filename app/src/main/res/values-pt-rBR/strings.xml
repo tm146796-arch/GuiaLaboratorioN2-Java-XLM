@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Estimador de Consumo Elétrico</string>
+    <string name="screen_title">Estimador de Consumo Elétrico</string>
+    <string name="screen_subtitle">Informe os dados do equipamento para estimar consumo e custo mensal.</string>
+    <string name="equipment_hint">Equipamento</string>
+    <string name="watts_hint">Potência (W)</string>
+    <string name="hours_hint">Horas por dia</string>
+    <string name="days_hint">Dias por mês</string>
+    <string name="rate_hint">Tarifa S/ por kWh</string>
+    <string name="discount_hint">Desconto (%) opcional</string>
+    <string name="calculate_button">Calcular consumo</string>
+    <string name="clear_button">Limpar</string>
+    <string name="result_empty">Resultados:</string>
+    <string name="result_format">Equipamento: %1$s\nPotência: %2$.2f W\nConsumo mensal: %3$.2f kWh\nCusto sem desconto: S/ %4$.2f\nCusto final: S/ %5$.2f</string>
+    <string name="error_required_field">Complete este campo</string>
+    <string name="error_complete_required">Complete todos os campos obrigatórios</string>
+    <string name="error_invalid_number">Informe um número válido</string>
+    <string name="error_equipment_required">Informe o nome do equipamento</string>
+    <string name="error_watts_range">A potência deve ser maior que 0</string>
+    <string name="error_hours_range">As horas devem ser maiores que 0 e no máximo 24</string>
+    <string name="error_days_range">Os dias devem estar entre 1 e 31</string>
+    <string name="error_rate_range">A tarifa deve ser maior que 0</string>
+    <string name="error_discount_range">O desconto deve estar entre 0 e 100</string>
+</resources>

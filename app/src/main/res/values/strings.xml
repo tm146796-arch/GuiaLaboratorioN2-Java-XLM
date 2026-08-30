@@ -1,3 +1,24 @@
 <resources>
-    <string name="app_name">GuiaLaboratorioN2-Java-XLM</string>
+    <string name="app_name">Electric Consumption Estimator</string>
+    <string name="screen_title">Electric Consumption Estimator</string>
+    <string name="screen_subtitle">Enter the equipment data to estimate monthly consumption and cost.</string>
+    <string name="equipment_hint">Equipment</string>
+    <string name="watts_hint">Power (W)</string>
+    <string name="hours_hint">Hours per day</string>
+    <string name="days_hint">Days per month</string>
+    <string name="rate_hint">Rate S/ per kWh</string>
+    <string name="discount_hint">Discount (%) optional</string>
+    <string name="calculate_button">Calculate consumption</string>
+    <string name="clear_button">Clear</string>
+    <string name="result_empty">Results:</string>
+    <string name="result_format">Equipment: %1$s\nPower: %2$.2f W\nMonthly consumption: %3$.2f kWh\nCost before discount: S/ %4$.2f\nFinal cost: S/ %5$.2f</string>
+    <string name="error_required_field">Complete this field</string>
+    <string name="error_complete_required">Complete all required fields</string>
+    <string name="error_invalid_number">Enter a valid number</string>
+    <string name="error_equipment_required">Enter the equipment name</string>
+    <string name="error_watts_range">Power must be greater than 0</string>
+    <string name="error_hours_range">Hours must be greater than 0 and at most 24</string>
+    <string name="error_days_range">Days must be between 1 and 31</string>
+    <string name="error_rate_range">Rate must be greater than 0</string>
+    <string name="error_discount_range">Discount must be between 0 and 100</string>
 </resources>
