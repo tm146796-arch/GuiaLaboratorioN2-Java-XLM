@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Conversor de Temperatura</string>
+    <string name="screen_title">Conversor de Temperatura</string>
+    <string name="temperature_hint">Temperatura</string>
+    <string name="convert_button">Converter</string>
+    <string name="clear_button">Limpar</string>
+    <string name="result_empty">Resultado:</string>
+    <string name="result_format">Resultado: %1$.2f %2$s</string>
+    <string name="conversion_celsius_to_fahrenheit">Celsius para Fahrenheit</string>
+    <string name="conversion_fahrenheit_to_celsius">Fahrenheit para Celsius</string>
+    <string name="error_empty_temperature">Informe uma temperatura</string>
+    <string name="error_invalid_number">Informe um número válido</string>
+    <string name="error_invalid_conversion">Selecione uma conversão válida</string>
+</resources>
