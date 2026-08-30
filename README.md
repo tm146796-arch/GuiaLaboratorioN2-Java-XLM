@@ -27,6 +27,8 @@ Celsius y Fahrenheit.
 - Conversión de Fahrenheit a Celsius.
 - Presentación del resultado con dos decimales.
 - Botón para limpiar la temperatura y el resultado.
+- Cierre automático del teclado al usar los botones o el selector.
+- Interfaz simple con espaciado, panel de formulario y bloque de resultado.
 - Validación de campo vacío con `setError()` y `Toast`.
 - Validación de valores no numéricos pegados manualmente.
 - Soporte para coma decimal, por ejemplo `25,5`.
@@ -39,6 +41,9 @@ Celsius y Fahrenheit.
 - `app/src/main/res/values/strings.xml`
 - `app/src/main/res/values-es/strings.xml`
 - `app/src/main/res/values-pt-rBR/strings.xml`
+- `app/src/main/res/values/colors.xml`
+- `app/src/main/res/drawable/bg_panel.xml`
+- `app/src/main/res/drawable/bg_result.xml`
 
 ### Casos de prueba sugeridos
 

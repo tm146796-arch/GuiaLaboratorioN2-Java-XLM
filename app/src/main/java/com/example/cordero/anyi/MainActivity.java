@@ -1,17 +1,17 @@
 package com.example.cordero.anyi;
 
+import android.annotation.SuppressLint;
+import android.content.Context;
 import android.os.Bundle;
+import android.view.View;
+import android.view.inputmethod.InputMethodManager;
 import android.widget.ArrayAdapter;
 import android.widget.EditText;
 import android.widget.Spinner;
 import android.widget.TextView;
 import android.widget.Toast;
 
-import androidx.activity.EdgeToEdge;
 import androidx.appcompat.app.AppCompatActivity;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 
 import java.util.Locale;
 
@@ -20,16 +20,11 @@ public class MainActivity extends AppCompatActivity {
     private Spinner spConversion;
     private TextView tvResultado;
 
+    @SuppressLint("ClickableViewAccessibility")
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
-        EdgeToEdge.enable(this);
         setContentView(R.layout.activity_main);
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
-        });
 
         etTemperatura = findViewById(R.id.etTemperatura);
         spConversion = findViewById(R.id.spConversion);
@@ -48,8 +43,19 @@ public class MainActivity extends AppCompatActivity {
         adapter.setDropDownViewResource(android.R.layout.simple_spinner_dropdown_item);
         spConversion.setAdapter(adapter);
 
-        findViewById(R.id.btnConvertir).setOnClickListener(v -> convertir());
-        findViewById(R.id.btnLimpiar).setOnClickListener(v -> limpiar());
+        spConversion.setOnTouchListener((v, event) -> {
+            ocultarTeclado(v);
+            return false;
+        });
+
+        findViewById(R.id.btnConvertir).setOnClickListener(v -> {
+            ocultarTeclado(v);
+            convertir();
+        });
+        findViewById(R.id.btnLimpiar).setOnClickListener(v -> {
+            ocultarTeclado(v);
+            limpiar();
+        });
     }
 
     private void convertir() {
@@ -96,5 +102,11 @@ public class MainActivity extends AppCompatActivity {
         etTemperatura.setText("");
         tvResultado.setText(R.string.result_empty);
         etTemperatura.requestFocus();
+    }
+
+    private void ocultarTeclado(View view) {
+        InputMethodManager imm =
+                (InputMethodManager) getSystemService(Context.INPUT_METHOD_SERVICE);
+        imm.hideSoftInputFromWindow(view.getWindowToken(), 0);
     }
 }

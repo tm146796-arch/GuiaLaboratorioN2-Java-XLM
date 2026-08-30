@@ -1,6 +1,7 @@
 <resources>
     <string name="app_name">Temperature Converter</string>
     <string name="screen_title">Temperature Converter</string>
+    <string name="screen_subtitle">Enter a value, choose the conversion and check the result.</string>
     <string name="temperature_hint">Temperature</string>
     <string name="convert_button">Convert</string>
     <string name="clear_button">Clear</string>
