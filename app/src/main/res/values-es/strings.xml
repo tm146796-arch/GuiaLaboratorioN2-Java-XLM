@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">Promedio Académico</string>
+    <string name="screen_title">Promedio Académico</string>
+    <string name="screen_subtitle">Ingresa las notas y ponderaciones para calcular el promedio ponderado.</string>
+    <string name="grade_1_hint">Nota 1 (0-20)</string>
+    <string name="weight_1_hint">Ponderación 1 (%)</string>
+    <string name="grade_2_hint">Nota 2 (0-20)</string>
+    <string name="weight_2_hint">Ponderación 2 (%)</string>
+    <string name="grade_3_hint">Nota 3 (0-20)</string>
+    <string name="weight_3_hint">Ponderación 3 (%)</string>
+    <string name="grade_4_hint">Nota 4 (0-20)</string>
+    <string name="weight_4_hint">Ponderación 4 (%)</string>
+    <string name="calculate_button">Calcular</string>
+    <string name="clear_button">Limpiar</string>
+    <string name="result_empty">Resultados:</string>
+    <string name="result_format">Promedio: %1$.2f\nEstado: %2$s</string>
+    <string name="status_approved">Aprobado</string>
+    <string name="status_in_progress">En proceso</string>
+    <string name="error_required_field">Completa este campo</string>
+    <string name="error_complete_all">Completa todas las notas y ponderaciones</string>
+    <string name="error_invalid_number">Ingresa un número válido</string>
+    <string name="error_grade_range">Las notas deben estar entre 0 y 20</string>
+    <string name="error_weight_range">Cada ponderación debe estar entre 0 y 100</string>
+    <string name="error_weight_sum">Las ponderaciones deben sumar 100%</string>
+</resources>

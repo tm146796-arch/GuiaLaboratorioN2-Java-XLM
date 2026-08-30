@@ -1,3 +1,25 @@
 <resources>
-    <string name="app_name">GuiaLaboratorioN2-Java-XLM</string>
+    <string name="app_name">Academic Average</string>
+    <string name="screen_title">Academic Average</string>
+    <string name="screen_subtitle">Enter the grades and weights to calculate the weighted average.</string>
+    <string name="grade_1_hint">Grade 1 (0-20)</string>
+    <string name="weight_1_hint">Weight 1 (%)</string>
+    <string name="grade_2_hint">Grade 2 (0-20)</string>
+    <string name="weight_2_hint">Weight 2 (%)</string>
+    <string name="grade_3_hint">Grade 3 (0-20)</string>
+    <string name="weight_3_hint">Weight 3 (%)</string>
+    <string name="grade_4_hint">Grade 4 (0-20)</string>
+    <string name="weight_4_hint">Weight 4 (%)</string>
+    <string name="calculate_button">Calculate</string>
+    <string name="clear_button">Clear</string>
+    <string name="result_empty">Results:</string>
+    <string name="result_format">Average: %1$.2f\nStatus: %2$s</string>
+    <string name="status_approved">Approved</string>
+    <string name="status_in_progress">In progress</string>
+    <string name="error_required_field">Complete this field</string>
+    <string name="error_complete_all">Complete all grades and weights</string>
+    <string name="error_invalid_number">Enter a valid number</string>
+    <string name="error_grade_range">Grades must be between 0 and 20</string>
+    <string name="error_weight_range">Each weight must be between 0 and 100</string>
+    <string name="error_weight_sum">Weights must add up to 100%</string>
 </resources>
